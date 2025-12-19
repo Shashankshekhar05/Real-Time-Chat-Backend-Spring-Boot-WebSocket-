@@ -1,0 +1,36 @@
+# Git Ignore File for Spring Boot Project
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test Coverage
+*.exec
+*.class
+
+# Application Properties (if containing sensitive data)
+# Uncomment if you don't want to commit application.properties
+# src/main/resources/application.properties
+
+# Spring Boot
+spring-boot-devtools.jar
